@@ -1,0 +1,11 @@
+# Load local .env environment variables without overriding system/CI variables
+python-dotenv>=1.0.1,<2.0.0
+
+# HTTP client for GitHub REST API integration (timeouts, sessions, error handling)
+requests>=2.32.3,<3.0.0
+
+# IANA timezone database required by Python's zoneinfo on Windows
+tzdata>=2024.2
+
+# Automated testing framework
+pytest>=8.3.0,<10.0.0
